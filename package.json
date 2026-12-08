@@ -1,0 +1,10 @@
+{
+  "name": "zaika-restaurant-app",
+  "version": "0.1.0",
+  "description": "Dine-in restaurant ordering app: table QR scan, Zomato-style menu, checkout and staff screens (front-end demo).",
+  "private": true,
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "license": "MIT"
+}
